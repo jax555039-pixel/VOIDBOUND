@@ -1,0 +1,11 @@
+## 0.0.1 beta
+
+## add
+        *[ ] write lore
+        *[ ] add first entity
+     undersatand the entity registration code
+     Understand how entity AI/goals work
+        *[ ] add first dimension
+     Understand the JSON assets rather than blindly copying them
+        *[ ] add first structure (NOT A PORTAL)
+     Understand structure/worldgen registration
